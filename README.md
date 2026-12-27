@@ -12,6 +12,6 @@ A photo of your cat becomes a clockwork cat. Repair her, and her music box wakes
 
 Runs in a current browser on a computer or a phone. Nothing to install, no account. The start takes about 7 MB; the first photo loads another 19 MB, once. English and German.
 
-[Gameplay video](video/tick-and-purr-gameplay.mp4) (MP4, to download)
+[Gameplay video](video/tick-and-purr-gameplay.mp4) (MP4, to download; spoken by Kokoro, an open speech model)
 
 This repository holds the built page. What it contains from others, with authors and licences, is listed in [licenses](licenses/README.txt).
