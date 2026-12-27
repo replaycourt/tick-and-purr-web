@@ -1,0 +1,8 @@
+The only change to Mediabunny 1.66.8 in this page, against https://github.com/Vanilagy/mediabunny/blob/v1.66.8/src/target.ts (MPL-2.0, like the file itself).
+Every buffer that may grow reserves 4 GB, and some browsers really take them from the system; a film of this page has about 10 MB.
+
+--- a/src/target.ts
++++ b/src/target.ts
+@@ -106 +106 @@
+-const ARRAY_BUFFER_MAX_SIZE = 2 ** 32;
++const ARRAY_BUFFER_MAX_SIZE = 2 ** 27;

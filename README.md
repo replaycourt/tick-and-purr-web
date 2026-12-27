@@ -10,7 +10,7 @@ A photo of your cat becomes a clockwork cat. Repair her, and her music box wakes
 - Put the sixteen parts of the clockwork back in and wind it up. Any part may go anywhere, and the mechanism shows what is wrong.
 - Let your cat's music box wake the second one, and keep a short film of your own cat if you like.
 
-Runs in a current browser on a computer or a phone, without download or account. English and German.
+Runs in a current browser on a computer or a phone. Nothing to install, no account. The start takes about 7 MB; the first photo loads another 19 MB, once. English and German.
 
 [Gameplay video](video/tick-and-purr-gameplay.mp4) (MP4, to download)
 
