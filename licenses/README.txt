@@ -7,6 +7,7 @@ U2-Netp, RTMPose-m (AP-10K), DINOv2-small    Apache-2.0    LICENSE.apache-2.0   
 Mediabunny          MPL-2.0      LICENSE.mediabunny                   1.66.8, film writer; source: https://github.com/Vanilagy/mediabunny/tree/v1.66.8; one line changed: mediabunny.patch
 Mediabunny AAC encoder   MPL-2.0   LICENSE.aac-encoder                1.66.8, only loaded where the browser writes no AAC; source as above
 FFmpeg (AAC encoder inside it)   LGPL-2.1 or later   LICENSE.ffmpeg   unmodified, commit 60a2818f76dcd1fee3155b1791304af104a0fc1b of https://github.com/FFmpeg/FFmpeg; how to build it anew: https://github.com/Vanilagy/mediabunny/blob/v1.66.8/packages/aac-encoder/README.md
+Kokoro-82M          Apache-2.0   LICENSE.apache-2.0                    not part of the page; spoke the narration of the gameplay video (voice af_heart); https://huggingface.co/hexgrad/Kokoro-82M
 Poly Haven          CC0 1.0      shape of the bare cat, light of the room
 
 Example photos, all CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), cropped or scaled down:
